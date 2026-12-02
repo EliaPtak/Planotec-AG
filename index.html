@@ -260,6 +260,7 @@ footer{background:var(--darker);color:#a8a8a8;font-size:15px}
 @keyframes waft{0%{transform:translateY(6px);opacity:0}40%{opacity:1}100%{transform:translateY(-10px);opacity:0}}
 
 .ref .img img,.ph img{display:block}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -284,7 +285,7 @@ footer{background:var(--darker);color:#a8a8a8;font-size:15px}
 <button class="totop" id="totop" aria-label="Nach oben">↑</button>
 
 <!-- Für Netlify Forms: damit Netlify das Kontaktformular erkennt -->
-<form name="kontakt" data-netlify="true" netlify-honeypot="bot-field" hidden>
+<form name="kontakt" data-netlify="true" netlify-honeypot="bot-field" hidden style="display:none" aria-hidden="true">
   <input name="name"><input name="firma"><input name="email"><input name="telefon"><select name="art"><option>x</option></select><textarea name="nachricht"></textarea><input type="checkbox" name="einverstanden"><input name="bot-field">
 </form>
 
