@@ -1,0 +1,46 @@
+{
+  "projekte": [
+    {
+      "titel": "Wohnüberbauung [Projektname]",
+      "kategorie": "Wohnbau",
+      "ort": "[Ort]",
+      "beschreibung": "HLKS-Planung und Fachbauleitung für [Anzahl] Wohnungen.",
+      "bild": ""
+    },
+    {
+      "titel": "Bürogebäude [Projektname]",
+      "kategorie": "Gewerbe",
+      "ort": "[Ort]",
+      "beschreibung": "Gesamtplanung Gebäudetechnik inklusive Gebäudeautomation.",
+      "bild": ""
+    },
+    {
+      "titel": "Gesamtsanierung [Projektname]",
+      "kategorie": "Sanierung",
+      "ort": "[Ort]",
+      "beschreibung": "Heizungsersatz mit Wärmepumpe und neue Komfortlüftung.",
+      "bild": ""
+    },
+    {
+      "titel": "Schulhaus [Projektname]",
+      "kategorie": "Öffentlich",
+      "ort": "[Ort]",
+      "beschreibung": "Lüftung, Sanitär und Elektro nach Minergie-Standard.",
+      "bild": ""
+    },
+    {
+      "titel": "Mehrfamilienhaus [Projektname]",
+      "kategorie": "Wohnbau",
+      "ort": "[Ort]",
+      "beschreibung": "Energiekonzept, Photovoltaik-Anlage und Sanitärplanung.",
+      "bild": ""
+    },
+    {
+      "titel": "Produktionshalle [Projektname]",
+      "kategorie": "Gewerbe",
+      "ort": "[Ort]",
+      "beschreibung": "Prozesskälte, Hallenlüftung und Elektroplanung.",
+      "bild": ""
+    }
+  ]
+}

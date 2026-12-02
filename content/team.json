@@ -1,0 +1,42 @@
+{
+  "personen": [
+    {
+      "name": "[Vorname Nachname]",
+      "funktion": "Geschäftsführer · Dipl. Ing. HLK",
+      "email": "",
+      "foto": ""
+    },
+    {
+      "name": "[Vorname Nachname]",
+      "funktion": "Projektleiterin Sanitär",
+      "email": "",
+      "foto": ""
+    },
+    {
+      "name": "[Vorname Nachname]",
+      "funktion": "Projektleiter Elektro",
+      "email": "",
+      "foto": ""
+    },
+    {
+      "name": "[Vorname Nachname]",
+      "funktion": "Projektleiter Lüftung & Klima",
+      "email": "",
+      "foto": ""
+    },
+    {
+      "name": "[Vorname Nachname]",
+      "funktion": "Gebäudetechnikplanerin Heizung",
+      "email": "",
+      "foto": ""
+    },
+    {
+      "name": "[Vorname Nachname]",
+      "funktion": "Lernender Gebäudetechnikplaner",
+      "email": "",
+      "foto": ""
+    }
+  ],
+  "stellen_titel": "Offene Stellen",
+  "stellen_text": "Sie planen gerne mit? Wir freuen uns über Ihre Spontanbewerbung – auch für Lehrstellen als Gebäudetechnikplaner/in."
+}

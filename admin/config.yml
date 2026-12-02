@@ -1,0 +1,151 @@
+# Decap CMS – Inhalte der Planotec-Website bearbeiten
+backend:
+  name: git-gateway
+  branch: main          # falls dein GitHub-Branch anders heisst (z. B. master), hier anpassen
+
+locale: de
+site_url: /
+display_url: /
+
+media_folder: images/uploads
+public_folder: /images/uploads
+
+collections:
+  - name: inhalte
+    label: Inhalte der Website
+    editor: { preview: false }
+    files:
+
+      - name: allgemein
+        label: "Allgemein & Kontaktdaten"
+        file: content/allgemein.json
+        fields:
+          - { name: firma, label: Firmenname, widget: string }
+          - { name: strasse, label: "Strasse & Nr.", widget: string }
+          - { name: plz_ort, label: "PLZ & Ort", widget: string }
+          - { name: telefon, label: Telefon, widget: string }
+          - { name: email, label: E-Mail, widget: string }
+          - { name: buerozeiten, label: Bürozeiten, widget: string }
+          - { name: slogan, label: "Kurzer Satz im Footer", widget: text }
+          - { name: topbar, label: "Schwarze Leiste ganz oben (3 Begriffe)", widget: list, field: { name: begriff, label: Begriff, widget: string } }
+
+      - name: start
+        label: Startseite
+        file: content/start.json
+        fields:
+          - { name: hero_kicker, label: "Kleine Zeile über dem Titel", widget: string }
+          - { name: hero_zeile_1, label: "Grosser Titel – Zeile 1", widget: string }
+          - { name: hero_zeile_2, label: "Grosser Titel – Zeile 2", widget: string }
+          - { name: hero_text, label: "Text unter dem Titel", widget: text }
+          - { name: ueber_titel, label: "Über uns – Titel", widget: string }
+          - { name: ueber_text, label: "Über uns – Text", widget: text }
+          - name: kennzahlen
+            label: Kennzahlen
+            widget: list
+            fields:
+              - { name: zahl, label: "Zahl (z. B. 25)", widget: string }
+              - { name: text, label: "Beschriftung (z. B. Jahre Erfahrung)", widget: string }
+          - { name: cta, label: "Satz im dunklen Kontakt-Band (auf allen Seiten)", widget: string }
+
+      - name: ueber_uns
+        label: "Seite: Über uns"
+        file: content/ueber_uns.json
+        fields:
+          - { name: titel, label: Titel, widget: string }
+          - { name: intro, label: "Einleitung im Seitenkopf", widget: text }
+          - { name: abschnitt_titel, label: "Titel 'Wer wir sind'", widget: string }
+          - { name: absaetze, label: "Text 'Wer wir sind' (ein Eintrag = ein Absatz)", widget: list, field: { name: absatz, label: Absatz, widget: text } }
+          - name: werte
+            label: Werte
+            widget: list
+            fields:
+              - { name: titel, label: Titel, widget: string }
+              - { name: text, label: Text, widget: text }
+          - { name: unabhaengig_titel, label: "Titel 'Unabhängigkeit'", widget: string }
+          - { name: unabhaengig_text, label: "Text 'Unabhängigkeit'", widget: text }
+
+      - name: leistungen
+        label: "Leistungen & Gewerke"
+        file: content/leistungen.json
+        fields:
+          - { name: titel, label: "Titel der Seite Leistungen", widget: string }
+          - { name: intro, label: "Einleitung der Seite Leistungen", widget: text }
+          - name: gewerke
+            label: Gewerke
+            label_singular: Gewerk
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: "Name (z. B. Sanitär)", widget: string }
+              - name: symbol
+                label: Symbol
+                widget: select
+                options:
+                  - { label: "Heizung (Wärme)", value: heat }
+                  - { label: "Lüftung (Luft)", value: air }
+                  - { label: "Sanitär (Tropfen)", value: water }
+                  - { label: "Elektro (Blitz)", value: elec }
+                  - { label: "Automation (Chip)", value: auto }
+                  - { label: "Energie (Blatt)", value: leaf }
+              - { name: kurz, label: "Kurzbeschreibung auf der Kachel", widget: text }
+              - { name: punkte, label: "Stichpunkte auf der Kachel", widget: list, field: { name: punkt, label: Punkt, widget: string } }
+              - { name: titel, label: "Titel der Detailseite", widget: string }
+              - { name: intro, label: "Einleitung der Detailseite", widget: text }
+              - name: schritte
+                label: "Schritte (So planen wir)"
+                label_singular: Schritt
+                widget: list
+                summary: "{{fields.titel}}"
+                fields:
+                  - { name: titel, label: Titel, widget: string }
+                  - { name: text, label: Text, widget: text }
+                  - { name: stichworte, label: Stichworte, widget: list, field: { name: wort, label: Stichwort, widget: string } }
+              - name: umfang
+                label: Leistungsumfang
+                widget: list
+                summary: "{{fields.titel}}"
+                fields:
+                  - { name: titel, label: Titel, widget: string }
+                  - { name: text, label: Text, widget: text }
+
+      - name: referenzen
+        label: Referenzen
+        file: content/referenzen.json
+        fields:
+          - name: projekte
+            label: Projekte
+            label_singular: Projekt
+            widget: list
+            summary: "{{fields.titel}}"
+            fields:
+              - { name: titel, label: Projektname, widget: string }
+              - { name: kategorie, label: Kategorie, widget: select, options: [Wohnbau, Gewerbe, Sanierung, Öffentlich] }
+              - { name: ort, label: Ort, widget: string }
+              - { name: beschreibung, label: Beschreibung, widget: text }
+              - { name: bild, label: "Foto (optional)", widget: image, required: false }
+
+      - name: team
+        label: Team
+        file: content/team.json
+        fields:
+          - name: personen
+            label: Personen
+            label_singular: Person
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: funktion, label: Funktion, widget: string }
+              - { name: email, label: "E-Mail (optional)", widget: string, required: false }
+              - { name: foto, label: "Foto (optional)", widget: image, required: false }
+          - { name: stellen_titel, label: "Offene Stellen – Titel", widget: string }
+          - { name: stellen_text, label: "Offene Stellen – Text", widget: text }
+
+      - name: rechtliches
+        label: "Impressum & Datenschutz"
+        file: content/rechtliches.json
+        fields:
+          - { name: kanton, label: "Handelsregister – Kanton", widget: string }
+          - { name: uid, label: "UID-Nummer", widget: string }
+          - { name: vertretung, label: "Vertretungsberechtigte Person(en)", widget: string }
+          - { name: datenschutz, label: "Datenschutzerklärung (ein Eintrag = ein Absatz)", widget: list, field: { name: absatz, label: Absatz, widget: text } }

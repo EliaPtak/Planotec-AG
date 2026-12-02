@@ -1,0 +1,12 @@
+{
+  "kanton": "[Kanton]",
+  "uid": "[CHE-XXX.XXX.XXX]",
+  "vertretung": "[Vorname Nachname]",
+  "datenschutz": [
+    "Wir behandeln Ihre Personendaten vertraulich und gemäss dem Schweizer Datenschutzgesetz (DSG).",
+    "Angaben aus dem Kontaktformular verwenden wir ausschliesslich zur Bearbeitung Ihrer Anfrage und geben sie nicht an Dritte weiter.",
+    "Diese Website lädt Schriften von Google Fonts. Dabei wird Ihre IP-Adresse an Google übermittelt.",
+    "Sie können jederzeit Auskunft über Ihre gespeicherten Daten verlangen sowie deren Berichtigung oder Löschung beantragen.",
+    "[Vollständige Datenschutzerklärung ergänzen und rechtlich prüfen lassen.]"
+  ]
+}

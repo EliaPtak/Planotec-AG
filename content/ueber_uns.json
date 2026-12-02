@@ -1,0 +1,26 @@
+{
+  "titel": "Ingenieurskunst, die man nicht sieht – aber spürt.",
+  "intro": "Ein unabhängiges Planungsbüro für Gebäudetechnik – persönlich, präzise und mit Blick auf die Zukunft.",
+  "abschnitt_titel": "Gebäudetechnik als ein Gesamtsystem.",
+  "absaetze": [
+    "Die Planotec AG plant Heizung, Lüftung, Klima, Sanitär und Elektro als ein abgestimmtes Ganzes – damit Gebäude effizient betrieben werden und sich für ihre Nutzerinnen und Nutzer richtig anfühlen.",
+    "Ob Neubau, Sanierung oder Umbau: Wir begleiten Bauherrschaften, Architekturbüros und Generalunternehmer persönlich, transparent und mit klarem Blick auf Kosten, Termine und Nachhaltigkeit.",
+    "[Hier kurz die Geschichte des Büros ergänzen: Gründungsjahr, Gründer, Standort, Entwicklung.]"
+  ],
+  "werte": [
+    {
+      "titel": "Präzise Planung",
+      "text": "Sauber dimensionierte Anlagen, klare Pläne und lückenlose Koordination mit allen Fachplanern."
+    },
+    {
+      "titel": "Persönliche Beratung",
+      "text": "Eine feste Ansprechperson begleitet Ihr Projekt – vom Vorprojekt bis zur Abnahme."
+    },
+    {
+      "titel": "Nachhaltige Lösungen",
+      "text": "Erneuerbare Energien, tiefer Verbrauch und Anlagen, die über Jahrzehnte wirtschaftlich laufen."
+    }
+  ],
+  "unabhaengig_titel": "Wir planen – wir verkaufen nichts.",
+  "unabhaengig_text": "Als unabhängiges Ingenieurbüro sind wir an keine Hersteller oder Installateure gebunden. So empfehlen wir die Lösung, die für Ihr Gebäude wirtschaftlich und technisch am besten passt."
+}

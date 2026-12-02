@@ -1,0 +1,23 @@
+{
+  "hero_kicker": "Planung · Beratung · Koordination",
+  "hero_zeile_1": "Gebäudetechnik",
+  "hero_zeile_2": "mit Weitblick",
+  "hero_text": "Planotec AG entwickelt präzise, wirtschaftliche und zukunftsfähige Lösungen für anspruchsvolle Bauprojekte – von der ersten Idee bis zur erfolgreichen Umsetzung.",
+  "ueber_titel": "Ingenieurskunst, die man nicht sieht – aber spürt.",
+  "ueber_text": "Die Planotec AG ist ein unabhängiges Planungsbüro für Gebäudetechnik. Wir planen Heizung, Lüftung, Klima, Sanitär und Elektro als ein abgestimmtes Gesamtsystem.",
+  "kennzahlen": [
+    {
+      "zahl": "[XX]",
+      "text": "Jahre Erfahrung"
+    },
+    {
+      "zahl": "[XXX]",
+      "text": "realisierte Projekte"
+    },
+    {
+      "zahl": "[XX]",
+      "text": "Mitarbeitende"
+    }
+  ],
+  "cta": "Sie planen ein Bauprojekt? Sprechen wir früh darüber."
+}

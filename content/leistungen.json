@@ -1,0 +1,468 @@
+{
+  "titel": "Von der ersten Idee bis zum fertigen Gebäude.",
+  "intro": "Scrollen Sie durch ein Projekt mit uns – und klicken Sie unten auf ein Gewerk, um mehr zu erfahren.",
+  "gewerke": [
+    {
+      "name": "Heizung",
+      "symbol": "heat",
+      "kurz": "Wärmeerzeugung und -verteilung, effizient dimensioniert und zukunftssicher.",
+      "punkte": [
+        "Wärmepumpen & Erdsonden",
+        "Fern- und Nahwärme",
+        "Solarthermie"
+      ],
+      "titel": "Wärme aus der Erde – effizient verteilt.",
+      "intro": "Am Beispiel einer Wärmepumpe mit Erdsonde: so kommt die Wärme aus dem Boden bis in jeden Raum.",
+      "schritte": [
+        {
+          "titel": "Bedarf & Heizlast",
+          "text": "Wir klären Ihre Bedürfnisse und berechnen die Heizlast des Gebäudes nach SIA 384/2 – die Grundlage für jede weitere Entscheidung.",
+          "stichworte": [
+            "Bedarfsabklärung",
+            "Heizlastberechnung",
+            "Varianten"
+          ]
+        },
+        {
+          "titel": "Wärmeerzeugung",
+          "text": "Wir vergleichen Wärmepumpe, Fernwärme, Holz und Solarthermie nach Investition, Betriebskosten und CO₂ – und planen die passende Lösung.",
+          "stichworte": [
+            "Wärmepumpe & Erdsonde",
+            "Fernwärme",
+            "Solarthermie"
+          ]
+        },
+        {
+          "titel": "Speicher & Hydraulik",
+          "text": "Speicher, Pumpen und Ventile werden so ausgelegt, dass die Anlage ruhig, leise und effizient läuft.",
+          "stichworte": [
+            "Speicher",
+            "Hydraulikschema",
+            "Pumpenauslegung"
+          ]
+        },
+        {
+          "titel": "Verteilung bis in den Raum",
+          "text": "Leitungen führen die Wärme zu Fussbodenheizung oder Heizkörpern in jedem Raum – mit hydraulischem Abgleich.",
+          "stichworte": [
+            "Fussbodenheizung",
+            "Heizkörper",
+            "Hydraulischer Abgleich"
+          ]
+        },
+        {
+          "titel": "Regelung & Inbetriebnahme",
+          "text": "Wir begleiten Montage, Inbetriebnahme und Einregulierung, bis die Anlage optimal läuft.",
+          "stichworte": [
+            "Fachbauleitung",
+            "Inbetriebnahme",
+            "Abnahme"
+          ]
+        }
+      ],
+      "umfang": [
+        {
+          "titel": "Wärmeerzeugung",
+          "text": "Wärmepumpen, Fernwärme, Holz und Solarthermie – wir vergleichen Varianten nach Kosten und CO₂."
+        },
+        {
+          "titel": "Wärmeverteilung",
+          "text": "Fussbodenheizung, Heizkörper und hydraulischer Abgleich."
+        },
+        {
+          "titel": "Heizungsersatz",
+          "text": "Ersatz fossiler Heizungen inkl. Bewilligung und Förderbeiträgen."
+        },
+        {
+          "titel": "Leistungsberechnung",
+          "text": "Heizlastberechnung nach SIA 384/2 als solide Grundlage."
+        }
+      ]
+    },
+    {
+      "name": "Lüftung & Klima",
+      "symbol": "air",
+      "kurz": "Gesundes Raumklima für Wohnen, Büro, Gewerbe und Spezialbauten.",
+      "punkte": [
+        "Komfortlüftung",
+        "Kühlung & Klimatisierung",
+        "Wärmerückgewinnung"
+      ],
+      "titel": "Frische Luft – ohne Wärme zu verlieren.",
+      "intro": "Eine Komfortlüftung tauscht verbrauchte gegen frische Luft und gewinnt dabei die Wärme zurück.",
+      "schritte": [
+        {
+          "titel": "Luftbedarf & Konzept",
+          "text": "Wir ermitteln den Luftbedarf jedes Raums und erstellen das Lüftungskonzept für Komfort, Hygiene und Energieeffizienz.",
+          "stichworte": [
+            "Luftmengen",
+            "Lüftungskonzept",
+            "Raumklima"
+          ]
+        },
+        {
+          "titel": "Aussenluft & Lüftungsgerät",
+          "text": "Planung der Aussenluftfassung und des Lüftungsgeräts mit Filter und Wärmerückgewinnung.",
+          "stichworte": [
+            "Filterung",
+            "Wärmerückgewinnung",
+            "Geräteauswahl"
+          ]
+        },
+        {
+          "titel": "Zuluft in die Räume",
+          "text": "Ein leises Kanalnetz verteilt die frische, vorgewärmte Luft in Wohn-, Schlaf- und Arbeitsräume.",
+          "stichworte": [
+            "Kanalnetz",
+            "Luftauslässe",
+            "Schallschutz"
+          ]
+        },
+        {
+          "titel": "Abluft & Fortluft",
+          "text": "Feuchte und verbrauchte Luft wird aus Küche, Bad und WC abgesaugt und als Fortluft nach draussen geführt.",
+          "stichworte": [
+            "Abluft Küche & Bad",
+            "Fortluft",
+            "Kondensat"
+          ]
+        },
+        {
+          "titel": "Brandschutz & Einregulierung",
+          "text": "Brandschutzklappen nach VKF, Einregulierung der Luftmengen und Abnahme der Anlage.",
+          "stichworte": [
+            "Brandschutz VKF",
+            "Einregulierung",
+            "Abnahme"
+          ]
+        }
+      ],
+      "umfang": [
+        {
+          "titel": "Komfortlüftung",
+          "text": "Kontrollierte Wohnungslüftung für Neubau und Sanierung."
+        },
+        {
+          "titel": "Kühlung & Klima",
+          "text": "Klimaanlagen, Free-Cooling und Kühldecken für Büro und Gewerbe."
+        },
+        {
+          "titel": "Spezialräume",
+          "text": "Lüftung für Küchen, Labors, Serverräume und Tiefgaragen."
+        },
+        {
+          "titel": "Brandschutz",
+          "text": "Rauch- und Wärmeabzug sowie Brandschutzklappen nach VKF."
+        }
+      ]
+    },
+    {
+      "name": "Sanitär",
+      "symbol": "water",
+      "kurz": "Hygienische, normgerechte Wasser- und Abwasseranlagen.",
+      "punkte": [
+        "Trinkwasser & Warmwasser",
+        "Abwasser & Entwässerung",
+        "Regenwassernutzung"
+      ],
+      "titel": "Vom Stadtwerk bis zur Dusche.",
+      "intro": "So fliesst das Trinkwasser durch ein Gebäude – und so verlässt es das Haus wieder.",
+      "schritte": [
+        {
+          "titel": "Hausanschluss bis ins Gebäude",
+          "text": "Wir planen die Hausanschlussleitung vom Netz des Stadtwerks bis ins Gebäude – inklusive Wasserzähler, Filter und Abstimmung mit der Wasserversorgung.",
+          "stichworte": [
+            "Anschlussgesuch",
+            "Wasserzähler",
+            "Filter & Rückflussverhinderer"
+          ]
+        },
+        {
+          "titel": "Wasserbehandlung",
+          "text": "Je nach Wasserqualität planen wir Enthärtung und Filtration – das schützt Leitungen, Armaturen und Geräte vor Kalk.",
+          "stichworte": [
+            "Wasseranalyse",
+            "Enthärtungsanlage",
+            "Filtration"
+          ]
+        },
+        {
+          "titel": "Warmwasser",
+          "text": "Wassererwärmer, Zirkulation und Legionellenschutz werden auf den tatsächlichen Bedarf ausgelegt.",
+          "stichworte": [
+            "Wassererwärmer",
+            "Zirkulation",
+            "Legionellenschutz"
+          ]
+        },
+        {
+          "titel": "Leitungen bis zum Endverbraucher",
+          "text": "Steigleitungen und Verteilung bringen Kalt- und Warmwasser zu Dusche, Lavabo, Küche und WC – dimensioniert nach SVGW.",
+          "stichworte": [
+            "Steigleitungen",
+            "Verteilung",
+            "Apparate"
+          ]
+        },
+        {
+          "titel": "Abwasser bis zur Kanalisation",
+          "text": "Fall- und Grundleitungen führen das Abwasser sicher in die Kanalisation; Regenwasser wird separat abgeleitet oder genutzt.",
+          "stichworte": [
+            "Fallleitungen",
+            "Grundleitungen",
+            "Regenwasser"
+          ]
+        }
+      ],
+      "umfang": [
+        {
+          "titel": "Trinkwasser",
+          "text": "Hausanschluss, Verteilung, Enthärtung und Hygiene nach SVGW."
+        },
+        {
+          "titel": "Warmwasser",
+          "text": "Wassererwärmer, Zirkulation und Legionellenschutz."
+        },
+        {
+          "titel": "Abwasser",
+          "text": "Entwässerung, Fallleitungen, Hebeanlagen und Regenwasser."
+        },
+        {
+          "titel": "Spezialanlagen",
+          "text": "Gas, Druckluft, Sprinkler und Regenwassernutzung."
+        }
+      ]
+    },
+    {
+      "name": "Elektro",
+      "symbol": "elec",
+      "kurz": "Sichere und durchdachte elektrische Infrastruktur.",
+      "punkte": [
+        "Stark- & Schwachstrom",
+        "Beleuchtung",
+        "Photovoltaik & E-Mobilität"
+      ],
+      "titel": "Strom vom Dach – sicher verteilt.",
+      "intro": "Von der Solaranlage bis zur Steckdose: so fliesst der Strom durch ein modernes Gebäude.",
+      "schritte": [
+        {
+          "titel": "Netzanschluss",
+          "text": "Wir planen den Hausanschluss mit dem Elektrizitätswerk – von der Anschlussleistung bis zur Zählerstelle.",
+          "stichworte": [
+            "Anschlussgesuch",
+            "Anschlussleistung",
+            "Zählerplatz"
+          ]
+        },
+        {
+          "titel": "Haupt- & Unterverteilungen",
+          "text": "Die Hauptverteilung verteilt den Strom sicher auf Unterverteilungen in den Geschossen.",
+          "stichworte": [
+            "Hauptverteilung",
+            "Unterverteilungen",
+            "Schutzkonzept"
+          ]
+        },
+        {
+          "titel": "Photovoltaik & Speicher",
+          "text": "Solaranlage, Wechselrichter und Batteriespeicher werden auf Ihren Eigenverbrauch abgestimmt.",
+          "stichworte": [
+            "Photovoltaik",
+            "Batteriespeicher",
+            "ZEV"
+          ]
+        },
+        {
+          "titel": "Installationen bis zum Verbraucher",
+          "text": "Leitungen, Steckdosen und Beleuchtung bis in jeden Raum – mit durchdachter Lichtplanung.",
+          "stichworte": [
+            "Installationen",
+            "Lichtplanung",
+            "Steckdosen"
+          ]
+        },
+        {
+          "titel": "E-Mobilität & Schwachstrom",
+          "text": "Ladestationen fürs E-Auto sowie Netzwerk, Telefonie und Sicherheitsanlagen.",
+          "stichworte": [
+            "Ladeinfrastruktur",
+            "Netzwerk",
+            "Sicherheit"
+          ]
+        }
+      ],
+      "umfang": [
+        {
+          "titel": "Starkstrom",
+          "text": "Hauptverteilung, Unterverteilungen und Installationen nach NIV."
+        },
+        {
+          "titel": "Schwachstrom",
+          "text": "Netzwerk, Telefonie, Türsprechanlage und Sicherheit."
+        },
+        {
+          "titel": "Beleuchtung",
+          "text": "Lichtplanung für Arbeitsplatz, Wohnen und Aussenraum."
+        },
+        {
+          "titel": "Photovoltaik & E-Mobilität",
+          "text": "Solaranlagen, Batteriespeicher, ZEV und Ladeinfrastruktur."
+        }
+      ]
+    },
+    {
+      "name": "Gebäudeautomation",
+      "symbol": "auto",
+      "kurz": "Alle Anlagen intelligent vernetzt und optimal im Betrieb.",
+      "punkte": [
+        "MSRL-Konzepte",
+        "Energiemonitoring",
+        "Betriebsoptimierung"
+      ],
+      "titel": "Ein Gebäude, das mitdenkt.",
+      "intro": "Sensoren, Steuerung und Aktoren arbeiten zusammen – für Komfort und tiefen Energieverbrauch.",
+      "schritte": [
+        {
+          "titel": "Konzept & Funktionsbeschrieb",
+          "text": "Wir definieren, was das Gebäude automatisch können soll – Komfort, Energie und Bedienung.",
+          "stichworte": [
+            "MSRL-Konzept",
+            "Funktionsbeschrieb",
+            "Bedienkonzept"
+          ]
+        },
+        {
+          "titel": "Sensoren im Raum",
+          "text": "Fühler messen Temperatur, CO₂, Präsenz und Helligkeit dort, wo es darauf ankommt.",
+          "stichworte": [
+            "Temperatur",
+            "CO₂",
+            "Präsenz & Licht"
+          ]
+        },
+        {
+          "titel": "Automationsstation",
+          "text": "Alle Messwerte laufen in der Automationsstation zusammen und werden nach klaren Regeln verarbeitet.",
+          "stichworte": [
+            "Steuerung",
+            "Programmierung",
+            "Schnittstellen"
+          ]
+        },
+        {
+          "titel": "Aktoren",
+          "text": "Heizung und Lüftung werden geregelt, Storen fahren automatisch und Licht schaltet nach Bedarf.",
+          "stichworte": [
+            "Heizung & Lüftung",
+            "Storen",
+            "Licht"
+          ]
+        },
+        {
+          "titel": "Leitsystem & Monitoring",
+          "text": "Im Leitsystem sehen Sie Zustand und Verbrauch aller Anlagen – und wir optimieren den Betrieb.",
+          "stichworte": [
+            "Visualisierung",
+            "Energiemonitoring",
+            "Betriebsoptimierung"
+          ]
+        }
+      ],
+      "umfang": [
+        {
+          "titel": "MSRL-Konzepte",
+          "text": "Messen, Steuern, Regeln und Leittechnik für alle Gewerke."
+        },
+        {
+          "titel": "Raumautomation",
+          "text": "Einzelraumregelung, Licht- und Storensteuerung."
+        },
+        {
+          "titel": "Energiemonitoring",
+          "text": "Verbrauchserfassung, Auswertungen und Visualisierung."
+        },
+        {
+          "titel": "Betriebsoptimierung",
+          "text": "Einregulierung und laufende Optimierung bestehender Anlagen."
+        }
+      ]
+    },
+    {
+      "name": "Energieberatung",
+      "symbol": "leaf",
+      "kurz": "Fundierte Grundlagen für Labels, Förderung und Sanierung.",
+      "punkte": [
+        "Energienachweise",
+        "Minergie & GEAK",
+        "Sanierungskonzepte"
+      ],
+      "titel": "Weniger Energie, mehr Komfort.",
+      "intro": "Von der Analyse bis zum Ziel: so machen wir Ihr Gebäude fit für die Zukunft.",
+      "schritte": [
+        {
+          "titel": "Aufnahme vor Ort",
+          "text": "Wir besichtigen Ihr Gebäude und erfassen Hülle, Haustechnik und Verbrauch.",
+          "stichworte": [
+            "Begehung",
+            "Verbrauchsdaten",
+            "Pläne"
+          ]
+        },
+        {
+          "titel": "Analyse & GEAK",
+          "text": "Der Gebäudeenergieausweis zeigt, wo Ihr Gebäude heute steht und wo Energie verloren geht.",
+          "stichworte": [
+            "GEAK",
+            "Schwachstellen",
+            "Effizienzklasse"
+          ]
+        },
+        {
+          "titel": "Massnahmenplan",
+          "text": "Dämmung, Fenster, Heizungsersatz und Photovoltaik – sinnvoll priorisiert und mit Kosten.",
+          "stichworte": [
+            "Massnahmen",
+            "Etappierung",
+            "Kostenschätzung"
+          ]
+        },
+        {
+          "titel": "Fördergelder",
+          "text": "Wir zeigen, welche Beiträge von Bund, Kanton und Gemeinde möglich sind, und unterstützen beim Gesuch.",
+          "stichworte": [
+            "Gebäudeprogramm",
+            "Kanton",
+            "Gemeinde"
+          ]
+        },
+        {
+          "titel": "Umsetzung & Erfolgskontrolle",
+          "text": "Auf Wunsch begleiten wir die Umsetzung und prüfen danach, ob die Ziele erreicht sind.",
+          "stichworte": [
+            "Begleitung",
+            "Nachweise",
+            "Erfolgskontrolle"
+          ]
+        }
+      ],
+      "umfang": [
+        {
+          "titel": "Energienachweise",
+          "text": "Kantonale Energienachweise für Neubau und Umbau."
+        },
+        {
+          "titel": "GEAK & GEAK Plus",
+          "text": "Gebäudeenergieausweis mit konkretem Massnahmenplan."
+        },
+        {
+          "titel": "Minergie",
+          "text": "Planung und Zertifizierung nach Minergie-Standards."
+        },
+        {
+          "titel": "Fördergelder",
+          "text": "Beratung zu Förderprogrammen von Bund, Kanton und Gemeinde."
+        }
+      ]
+    }
+  ]
+}

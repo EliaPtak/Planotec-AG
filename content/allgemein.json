@@ -1,0 +1,14 @@
+{
+  "firma": "Planotec AG",
+  "strasse": "[Strasse Nr.]",
+  "plz_ort": "[PLZ Ort]",
+  "telefon": "[+41 XX XXX XX XX]",
+  "email": "info@planotec.ch",
+  "buerozeiten": "Mo – Fr, 08:00 – 17:00",
+  "slogan": "Unabhängige Gebäudetechnikplanung – präzise, persönlich, nachhaltig.",
+  "topbar": [
+    "Präzise Planung",
+    "Persönliche Beratung",
+    "Nachhaltige Lösungen"
+  ]
+}
